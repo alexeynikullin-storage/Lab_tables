@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TArrayHash.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TArrayHash.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TArrayTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TArrayTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TBalanceNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TBalanceNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TDataCom.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TDataCom.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TDatValue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TDatValue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\THashTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\THashTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TListHash.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TListHash.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TScanTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TScanTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TSortTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TSortTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTreeTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TTreeTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTreeNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TTreeNode.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTabRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TTabRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TBalanceTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab_tables\\include\\TBalanceTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\poncy\\source\\repos\\Lab_tables\\CMakePresets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakePresets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "THashTable.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\THashTable.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\THashTable.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\THashTable.h",
+              "RelativeToolTip": "Lab_tables\\include\\THashTable.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:18:00.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TListHash.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TListHash.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TListHash.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TListHash.h",
+              "RelativeToolTip": "Lab_tables\\include\\TListHash.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwB4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:18:39.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TSortTable.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TSortTable.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TSortTable.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TSortTable.h",
+              "RelativeToolTip": "Lab_tables\\include\\TSortTable.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:14:09.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TTable.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTable.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TTable.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTable.h",
+              "RelativeToolTip": "Lab_tables\\include\\TTable.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwCMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:13:29.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TScanTable.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TScanTable.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TScanTable.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TScanTable.h",
+              "RelativeToolTip": "Lab_tables\\include\\TScanTable.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:13:48.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TDatValue.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TDatValue.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TDatValue.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TDatValue.h",
+              "RelativeToolTip": "Lab_tables\\include\\TDatValue.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T16:17:28.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TDataCom.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TDataCom.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TDataCom.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TDataCom.h",
+              "RelativeToolTip": "Lab_tables\\include\\TDataCom.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T16:25:50.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TBalanceNode.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TBalanceNode.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TBalanceNode.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TBalanceNode.h",
+              "RelativeToolTip": "Lab_tables\\include\\TBalanceNode.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:17:20.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TArrayTable.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TArrayTable.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TArrayTable.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TArrayTable.h",
+              "RelativeToolTip": "Lab_tables\\include\\TArrayTable.h",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:10:54.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TArrayHash.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TArrayHash.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TArrayHash.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TArrayHash.h",
+              "RelativeToolTip": "Lab_tables\\include\\TArrayHash.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:18:20.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TTreeTable.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTreeTable.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TTreeTable.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTreeTable.h",
+              "RelativeToolTip": "Lab_tables\\include\\TTreeTable.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:15:02.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TTreeNode.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTreeNode.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TTreeNode.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTreeNode.h",
+              "RelativeToolTip": "Lab_tables\\include\\TTreeNode.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:14:41.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TTabRecord.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTabRecord.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TTabRecord.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TTabRecord.h",
+              "RelativeToolTip": "Lab_tables\\include\\TTabRecord.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwCYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:23:54.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TBalanceTree.h",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TBalanceTree.h",
+              "RelativeDocumentMoniker": "Lab_tables\\include\\TBalanceTree.h",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\Lab_tables\\include\\TBalanceTree.h",
+              "RelativeToolTip": "Lab_tables\\include\\TBalanceTree.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-30T10:17:44.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CMakePresets.json",
+              "DocumentMoniker": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\CMakePresets.json",
+              "RelativeDocumentMoniker": "CMakePresets.json",
+              "ToolTip": "C:\\Users\\poncy\\source\\repos\\Lab_tables\\CMakePresets.json",
+              "RelativeToolTip": "CMakePresets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-30T10:08:28.138Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
